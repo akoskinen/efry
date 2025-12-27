@@ -1,0 +1,17 @@
+.DS_Store
+
+# Local env/secrets
+.env
+.env.*
+
+# Node/Next (portal)
+apps/member-portal/node_modules/
+apps/member-portal/.next/
+apps/member-portal/out/
+apps/member-portal/.vercel/
+
+# Local npm artifacts created during scaffolding in this repo
+.npm-cache/
+.npm-logs/
+
+
